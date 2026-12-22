@@ -22,7 +22,7 @@ Si `claude`, `ruby` o PyYAML no están disponibles en tu entorno, dilo explícit
 - `skill/`: copia del skill que se empaqueta en el .zip (añade `.skill.json`). Debe ser idéntica a `plugins/bayesian-compose/skills/bayesian-compose/`.
 - `commands/bayes.md`: comando `/bayes`.
 - `plugins/bayesian-compose/commands/bayes.md`: comando `/bayes` que se instala con el plugin; copia idéntica de `commands/bayes.md`.
-- `README.md`, `CHANGELOG.md`, `PRIVACY.md`, `LICENSE`.
+- `README.md`, `CHANGELOG.md`, `PRIVACY.md`, `SECURITY.md`, `LICENSE`.
 
 ## Convenciones
 - Idioma del repositorio: español (los manifiestos JSON están en inglés). Commits en español, una línea descriptiva.
