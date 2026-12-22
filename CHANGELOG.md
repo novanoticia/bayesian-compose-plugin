@@ -24,6 +24,7 @@ Todos los cambios relevantes del plugin/skill `bayesian-compose` se documentan a
   de telemetría; los registros requieren una petición expresa.
 - `PRIVACY.md` explica la configuración personal y cómo se activa la telemetría
   en cada versión.
+- Los comentarios de `config.yaml` indican que la telemetría requiere pedirla.
 
 ## [1.3.0] — 2026-10-06
 

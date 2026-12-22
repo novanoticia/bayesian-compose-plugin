@@ -436,9 +436,11 @@ criterios_epistemicos:
 # Telemetría (opcional)
 # ───────────────────────────────────────────────────────────────
 #
-# Solo se escribe si el directorio ~/.bayesian-compose/ existe.
-# El skill NO lo crea automáticamente.
-# Para activar: mkdir -p ~/.bayesian-compose
+# Solo se escribe si lo pides expresamente y el directorio
+# ~/.bayesian-compose/ existe. Crear la configuración no la activa.
+# El skill NO crea el directorio automáticamente para telemetría.
+# Para activar: pídelo al asistente y, si el directorio no existe,
+# créalo con: mkdir -p ~/.bayesian-compose
 # Solo metadatos: nunca se registra el texto del mensaje ni datos
 # identificativos del destinatario o de terceros.
 #
