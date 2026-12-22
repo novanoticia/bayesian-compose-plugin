@@ -22,6 +22,8 @@ Todos los cambios relevantes del plugin/skill `bayesian-compose` se documentan a
   prioridad a la copia personal y `/bayes` reconoce peticiones de configuración.
 - Crear el directorio para el config ya no se interpreta como activación
   de telemetría; los registros requieren una petición expresa.
+- `PRIVACY.md` explica la configuración personal y cómo se activa la telemetría
+  en cada versión.
 
 ## [1.3.0] — 2026-10-06
 
